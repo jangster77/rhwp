@@ -1,0 +1,242 @@
+{
+  "os": "Windows 10 Pro 22H2 (10.0.19045.6466)",
+  "print": "원본 용지·방향, 100%, 1-up, 전체 쪽",
+  "files": [
+    {
+      "input": "samples/issue9670/equation-behind.hwp",
+      "input_sha256": "3da90719687c901378f322f3d1c5696134ed00826d84d81506a562ae507d83c9",
+      "pr_heads": {
+        "9851": "ee15d934ffb6962c91056de521c0258d34760cb9",
+        "9852": "c12e8653a45fb94f0a190f2bca7bf2fdbe13536f"
+      },
+      "input_saved_with": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.2129"
+      },
+      "pdf": "issue9670/hwp/equation-behind-2020.pdf",
+      "pdf_sha256": "84bb2e7d076010362d5ec9ad0262b70510f6baf03b9bbbf54ff1bfa921879805",
+      "pdf_bytes": 14133,
+      "pages": 1,
+      "page_size": "595 x 841 pts (A4)",
+      "fonts": [
+        "HCRBatang",
+        "HyhwpEQ"
+      ],
+      "hancom_version": "11.0.0.9172",
+      "pdf_creator": "Hwp 2020 11.0.0.9172",
+      "pdf_producer": "Hancom PDF 1.3.0.550",
+      "mcp_engine": "2020",
+      "mcp_job_id": "ec63d967-931e-4aa1-85b5-a4eaf4efcb5d",
+      "pdf_print_method": 0,
+      "pdf_output_mode": "hancom2020_pdf_driver_one_up",
+      "mcp_input_preprocess": "scripts_disabled"
+    },
+    {
+      "input": "samples/issue9670/equation-behind.hwpx",
+      "input_sha256": "e0480a27d0602168ee049b1a01a4d4692c160dd396bb2880b12d3c5ef6d16456",
+      "pr_heads": {
+        "9851": "ee15d934ffb6962c91056de521c0258d34760cb9",
+        "9852": "c12e8653a45fb94f0a190f2bca7bf2fdbe13536f"
+      },
+      "input_saved_with": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.3524"
+      },
+      "pdf": "issue9670/hwpx/equation-behind-2020.pdf",
+      "pdf_sha256": "f1273aaf4dd7aa720db9541fbd395a0b8feba401618ef0bf1408b74e753df81d",
+      "pdf_bytes": 14133,
+      "pages": 1,
+      "page_size": "595 x 841 pts (A4)",
+      "fonts": [
+        "HCRBatang",
+        "HyhwpEQ"
+      ],
+      "hancom_version": "11.0.0.9172",
+      "pdf_creator": "Hwp 2020 11.0.0.9172",
+      "pdf_producer": "Hancom PDF 1.3.0.550",
+      "mcp_engine": "2020",
+      "mcp_job_id": "57116aca-f70a-4785-b86f-e01174f3293d",
+      "pdf_print_method": 0,
+      "pdf_output_mode": "hancom2020_pdf_driver_one_up",
+      "mcp_input_preprocess": "none"
+    },
+    {
+      "input": "samples/issue9670/equation-front.hwp",
+      "input_sha256": "ea08b124f3207cff98857bd1a8bd3f95da66f0b2d534a671c474e1c959df87e2",
+      "pr_heads": {
+        "9851": "ee15d934ffb6962c91056de521c0258d34760cb9",
+        "9852": "c12e8653a45fb94f0a190f2bca7bf2fdbe13536f"
+      },
+      "input_saved_with": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.2129"
+      },
+      "pdf": "issue9670/hwp/equation-front-2020.pdf",
+      "pdf_sha256": "532167f5396bb9b7e3c0b9682642a3bbf7984a7bc957d5b01fbdc46da8355ac7",
+      "pdf_bytes": 14190,
+      "pages": 1,
+      "page_size": "595 x 841 pts (A4)",
+      "fonts": [
+        "HCRBatang",
+        "HyhwpEQ"
+      ],
+      "hancom_version": "11.0.0.9172",
+      "pdf_creator": "Hwp 2020 11.0.0.9172",
+      "pdf_producer": "Hancom PDF 1.3.0.550",
+      "mcp_engine": "2020",
+      "mcp_job_id": "82bc89ea-c8e2-4556-a5f1-edddd77176d6",
+      "pdf_print_method": 0,
+      "pdf_output_mode": "hancom2020_pdf_driver_one_up",
+      "mcp_input_preprocess": "scripts_disabled"
+    },
+    {
+      "input": "samples/issue9670/equation-front.hwpx",
+      "input_sha256": "c4794e498d58a49f889d14dba5fde95b6e709f8d80015ceb8cfcda62e13adc30",
+      "pr_heads": {
+        "9851": "ee15d934ffb6962c91056de521c0258d34760cb9",
+        "9852": "c12e8653a45fb94f0a190f2bca7bf2fdbe13536f"
+      },
+      "input_saved_with": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.3524"
+      },
+      "pdf": "issue9670/hwpx/equation-front-2020.pdf",
+      "pdf_sha256": "8554140798c782585da8c2fa6a66341359b6c56ea70f1547808deceae08e44bc",
+      "pdf_bytes": 14190,
+      "pages": 1,
+      "page_size": "595 x 841 pts (A4)",
+      "fonts": [
+        "HCRBatang",
+        "HyhwpEQ"
+      ],
+      "hancom_version": "11.0.0.9172",
+      "pdf_creator": "Hwp 2020 11.0.0.9172",
+      "pdf_producer": "Hancom PDF 1.3.0.550",
+      "mcp_engine": "2020",
+      "mcp_job_id": "b55f8c48-d01f-4f89-967e-adb78c189977",
+      "pdf_print_method": 0,
+      "pdf_output_mode": "hancom2020_pdf_driver_one_up",
+      "mcp_input_preprocess": "none"
+    },
+    {
+      "input": "samples/issue9670/equation-square.hwp",
+      "input_sha256": "32865ff1e96327bd56828699a0b78c565a33cf2026ee91d9ba091dd251dd216e",
+      "pr_heads": {
+        "9851": "ee15d934ffb6962c91056de521c0258d34760cb9",
+        "9852": "c12e8653a45fb94f0a190f2bca7bf2fdbe13536f"
+      },
+      "input_saved_with": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.2129"
+      },
+      "pdf": "issue9670/hwp/equation-square-2020.pdf",
+      "pdf_sha256": "45efc1ae301d676207ebf8c8948de9488ec62e97ea9692aefcebcde6f13347d9",
+      "pdf_bytes": 14191,
+      "pages": 1,
+      "page_size": "595 x 841 pts (A4)",
+      "fonts": [
+        "HCRBatang",
+        "HyhwpEQ"
+      ],
+      "hancom_version": "11.0.0.9172",
+      "pdf_creator": "Hwp 2020 11.0.0.9172",
+      "pdf_producer": "Hancom PDF 1.3.0.550",
+      "mcp_engine": "2020",
+      "mcp_job_id": "d30f3035-0750-4f9b-8b73-44e00c08e81a",
+      "pdf_print_method": 0,
+      "pdf_output_mode": "hancom2020_pdf_driver_one_up",
+      "mcp_input_preprocess": "scripts_disabled"
+    },
+    {
+      "input": "samples/issue9670/equation-square.hwpx",
+      "input_sha256": "e6b6a1d034318d63a2522a1f8f5bee063abea96a5259022f29e8c30197efa306",
+      "pr_heads": {
+        "9851": "ee15d934ffb6962c91056de521c0258d34760cb9",
+        "9852": "c12e8653a45fb94f0a190f2bca7bf2fdbe13536f"
+      },
+      "input_saved_with": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.3524"
+      },
+      "pdf": "issue9670/hwpx/equation-square-2020.pdf",
+      "pdf_sha256": "5335a0f2851f80fc23327da48b208cebe9b956c9463814399d0a4ba8b058dcf3",
+      "pdf_bytes": 14191,
+      "pages": 1,
+      "page_size": "595 x 841 pts (A4)",
+      "fonts": [
+        "HCRBatang",
+        "HyhwpEQ"
+      ],
+      "hancom_version": "11.0.0.9172",
+      "pdf_creator": "Hwp 2020 11.0.0.9172",
+      "pdf_producer": "Hancom PDF 1.3.0.550",
+      "mcp_engine": "2020",
+      "mcp_job_id": "c7ca591c-14fd-4af7-b0af-838020523980",
+      "pdf_print_method": 0,
+      "pdf_output_mode": "hancom2020_pdf_driver_one_up",
+      "mcp_input_preprocess": "none"
+    },
+    {
+      "input": "samples/issue9770/plane-before.hwp",
+      "input_sha256": "0930a726e0c430b7332a68f5cbb604d6387dcac63acfcc94656ab9551431adcd",
+      "pr_heads": {
+        "9851": "ee15d934ffb6962c91056de521c0258d34760cb9"
+      },
+      "input_saved_with": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.2129"
+      },
+      "pdf": "issue9770/hwp/plane-before-2020.pdf",
+      "pdf_sha256": "ae4a664766662c8c150afb5b479b8fa79a0a58e4845014701de311f80073b666",
+      "pdf_bytes": 10447,
+      "pages": 1,
+      "page_size": "595 x 841 pts (A4)",
+      "fonts": [
+        "HCRBatang"
+      ],
+      "hancom_version": "11.0.0.9172",
+      "pdf_creator": "Hwp 2020 11.0.0.9172",
+      "pdf_producer": "Hancom PDF 1.3.0.550",
+      "mcp_engine": "2020",
+      "mcp_job_id": "5bd02ec0-fa7d-4c34-b632-a4dbd5996ab4",
+      "pdf_print_method": 0,
+      "pdf_output_mode": "hancom2020_pdf_driver_one_up",
+      "mcp_input_preprocess": "scripts_disabled"
+    },
+    {
+      "input": "samples/issue9770/plane-before.hwpx",
+      "input_sha256": "dd6aa876495e26c55741be1c2ea9685ae225e037628d2492f0c4924a3741a285",
+      "pr_heads": {
+        "9851": "ee15d934ffb6962c91056de521c0258d34760cb9"
+      },
+      "input_saved_with": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.3524"
+      },
+      "pdf": "issue9770/hwpx/plane-before-2020.pdf",
+      "pdf_sha256": "29cf4b2d3e555b758a3c1ca8eb37616377f8ee91f5d2f58b54d0544eae6355ef",
+      "pdf_bytes": 10447,
+      "pages": 1,
+      "page_size": "595 x 841 pts (A4)",
+      "fonts": [
+        "HCRBatang"
+      ],
+      "hancom_version": "11.0.0.9172",
+      "pdf_creator": "Hwp 2020 11.0.0.9172",
+      "pdf_producer": "Hancom PDF 1.3.0.550",
+      "mcp_engine": "2020",
+      "mcp_job_id": "012136be-0d49-40fa-aefd-8a4589309520",
+      "pdf_print_method": 0,
+      "pdf_output_mode": "hancom2020_pdf_driver_one_up",
+      "mcp_input_preprocess": "none"
+    }
+  ]
+}
