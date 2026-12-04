@@ -1,0 +1,808 @@
+{
+  "os": "Windows 10 Pro 22H2 (10.0.19045.6466)",
+  "print": "원본 용지·방향, 100%, 1-up, 전체 쪽",
+  "files": [
+    {
+      "pr": 9853,
+      "case": "original",
+      "input_name": "signed-offset-before.hwp",
+      "input_sha256": "4faf75d434289859342f22aa3082679f7b9a1fb219e8bdc3d0fd1addc29c9f96",
+      "source_url": "https://github.com/turbobit/rhwp/blob/57c6466d5bde251201fb1285e1b719d99b89657e/samples/issue9771/signed-offset-before.hwp",
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.2129"
+      },
+      "pdf_path": "pr-9853/original/hwp/signed-offset-before-2020.pdf",
+      "pdf_sha256": "3a934f266cdf98c07590cdaa7b5833d852423423dbc3b4f40ed1e00184c4f28c",
+      "pdf_size": 10093,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2020 11.0.0.9172",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2020",
+        "job_id": "e3be64b1-fa3e-4a82-b3aa-8bac01fde313",
+        "mode": "hancom2020_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9853,
+      "case": "original",
+      "input_name": "signed-offset-before.hwp",
+      "input_sha256": "4faf75d434289859342f22aa3082679f7b9a1fb219e8bdc3d0fd1addc29c9f96",
+      "source_url": "https://github.com/turbobit/rhwp/blob/57c6466d5bde251201fb1285e1b719d99b89657e/samples/issue9771/signed-offset-before.hwp",
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.2129"
+      },
+      "pdf_path": "pr-9853/original/hwp/signed-offset-before-2024.pdf",
+      "pdf_sha256": "cd8e862677e02bcf81f3e3d2793d34a8e1f30e4f952aa00bc4cf7e561fc5d838",
+      "pdf_size": 12044,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2024 13.0.0.4225",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2024",
+        "job_id": "b9ab7eb3-06d6-458f-baa0-703b3b370fbb",
+        "mode": "hancom2024_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9853,
+      "case": "original",
+      "input_name": "signed-offset-after.hwp",
+      "input_sha256": "4cd547c407f06c27b8731599acbf42f432747ad37a81762b5646ce13fbc40999",
+      "source_url": "https://github.com/turbobit/rhwp/blob/57c6466d5bde251201fb1285e1b719d99b89657e/samples/issue9771/signed-offset-after.hwp",
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.2129"
+      },
+      "pdf_path": "pr-9853/original/hwp/signed-offset-after-2020.pdf",
+      "pdf_sha256": "5f40379c75f2e0bc6798ea53c75a7e0de2d5f61c5c570e9f51254e0d954bbcb8",
+      "pdf_size": 10093,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2020 11.0.0.9172",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2020",
+        "job_id": "51f113f2-d12f-4313-af35-9a193c8fe62d",
+        "mode": "hancom2020_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9853,
+      "case": "original",
+      "input_name": "signed-offset-after.hwp",
+      "input_sha256": "4cd547c407f06c27b8731599acbf42f432747ad37a81762b5646ce13fbc40999",
+      "source_url": "https://github.com/turbobit/rhwp/blob/57c6466d5bde251201fb1285e1b719d99b89657e/samples/issue9771/signed-offset-after.hwp",
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.2129"
+      },
+      "pdf_path": "pr-9853/original/hwp/signed-offset-after-2024.pdf",
+      "pdf_sha256": "dc46f80f1f2051e9e723d4b5539db75c056acaf1cd4d8cbc46c2a1b91aee449b",
+      "pdf_size": 12044,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2024 13.0.0.4225",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2024",
+        "job_id": "d0bf0da2-9ef7-453d-9a22-0d6ec2053e16",
+        "mode": "hancom2024_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9853,
+      "case": "original",
+      "input_name": "signed-offset-before.hwpx",
+      "input_sha256": "126e0738404d9b641d856e10dffccd1b6a04ce0b5b87bd9d32a9c0b72841882c",
+      "source_url": "https://github.com/turbobit/rhwp/blob/57c6466d5bde251201fb1285e1b719d99b89657e/samples/issue9771/signed-offset-before.hwpx",
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.3524"
+      },
+      "pdf_path": "pr-9853/original/hwpx/signed-offset-before-2020.pdf",
+      "pdf_sha256": "329815f1d0f4705e8cb4dcb455ae4f78a418bc2e452b671abeb02db549f69373",
+      "pdf_size": 10093,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2020 11.0.0.9172",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2020",
+        "job_id": "0fdbb938-70c1-40f2-825a-30e3a52f2f8a",
+        "mode": "hancom2020_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "none"
+      }
+    },
+    {
+      "pr": 9853,
+      "case": "original",
+      "input_name": "signed-offset-before.hwpx",
+      "input_sha256": "126e0738404d9b641d856e10dffccd1b6a04ce0b5b87bd9d32a9c0b72841882c",
+      "source_url": "https://github.com/turbobit/rhwp/blob/57c6466d5bde251201fb1285e1b719d99b89657e/samples/issue9771/signed-offset-before.hwpx",
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.3524"
+      },
+      "pdf_path": "pr-9853/original/hwpx/signed-offset-before-2024.pdf",
+      "pdf_sha256": "e56fb6da0c16e719693d493948c3213bad06647aac831d6753d17d2bdffb4b77",
+      "pdf_size": 12044,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2024 13.0.0.4225",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2024",
+        "job_id": "f4bba04e-15ea-4c05-944a-454e02d02f40",
+        "mode": "hancom2024_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "none"
+      }
+    },
+    {
+      "pr": 9853,
+      "case": "original",
+      "input_name": "signed-offset-after.hwpx",
+      "input_sha256": "74c830bf27687431502cc5ede80959dac24119359ab83b71ddcad5d48584c12b",
+      "source_url": "https://github.com/turbobit/rhwp/blob/57c6466d5bde251201fb1285e1b719d99b89657e/samples/issue9771/signed-offset-after.hwpx",
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.3524"
+      },
+      "pdf_path": "pr-9853/original/hwpx/signed-offset-after-2020.pdf",
+      "pdf_sha256": "53aacbd15ebb6cae2413cd0d0130bcdb6c291d28ac16a4e89402d4dc5ada9062",
+      "pdf_size": 10093,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2020 11.0.0.9172",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2020",
+        "job_id": "2fd8f7f9-3816-45f7-8209-fa41be710305",
+        "mode": "hancom2020_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "none"
+      }
+    },
+    {
+      "pr": 9853,
+      "case": "original",
+      "input_name": "signed-offset-after.hwpx",
+      "input_sha256": "74c830bf27687431502cc5ede80959dac24119359ab83b71ddcad5d48584c12b",
+      "source_url": "https://github.com/turbobit/rhwp/blob/57c6466d5bde251201fb1285e1b719d99b89657e/samples/issue9771/signed-offset-after.hwpx",
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.3524"
+      },
+      "pdf_path": "pr-9853/original/hwpx/signed-offset-after-2024.pdf",
+      "pdf_sha256": "323b63f6c6128e184401a87e8790156d3800ec72ed946e4fc5c1d2cb3a7146f9",
+      "pdf_size": 12044,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2024 13.0.0.4225",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2024",
+        "job_id": "6d827492-c898-466a-aa1f-665dd1239b70",
+        "mode": "hancom2024_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "none"
+      }
+    },
+    {
+      "pr": 9854,
+      "case": "original",
+      "input_name": "re-03-latin-only-hancom.hwp",
+      "input_sha256": "52b8da3a7cd5625a5e9624aaa532be5faa29d9fc0fc96cc982109729d53cb09f",
+      "source_url": "https://github.com/edwardkim/rhwp/blob/d8ef16c0cb3c5939be891f994221cc67b56d7625/samples/re-03-latin-only-hancom.hwp",
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2010",
+        "version": "8.0.0.466"
+      },
+      "pdf_path": "pr-9854/original/hwp/re-03-latin-only-hancom-2020.pdf",
+      "pdf_sha256": "cca10617a9dfb4a68cb04ce42315986544ff6dbca03a8e1e57a388371a29ed98",
+      "pdf_size": 13028,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2020 11.0.0.9172",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2020",
+        "job_id": "aed242c4-36a2-462a-90d5-ce4e49c5ce71",
+        "mode": "hancom2020_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9854,
+      "case": "original",
+      "input_name": "re-03-latin-only-hancom.hwp",
+      "input_sha256": "52b8da3a7cd5625a5e9624aaa532be5faa29d9fc0fc96cc982109729d53cb09f",
+      "source_url": "https://github.com/edwardkim/rhwp/blob/d8ef16c0cb3c5939be891f994221cc67b56d7625/samples/re-03-latin-only-hancom.hwp",
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2010",
+        "version": "8.0.0.466"
+      },
+      "pdf_path": "pr-9854/original/hwp/re-03-latin-only-hancom-2024.pdf",
+      "pdf_sha256": "36e1c4a1ffc3e7f7c9dcbde15457a670439ac75512326dc0d0189c356ab0f5be",
+      "pdf_size": 14980,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2024 13.0.0.4225",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2024",
+        "job_id": "ab96349d-4b7e-4f09-ac52-ed226fb3dbf4",
+        "mode": "hancom2024_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9854,
+      "case": "original",
+      "input_name": "inner-table-01.hwp",
+      "input_sha256": "15c24b0dabec0353da4e8445155f16a46eac6d370d5d65c81e8aa1cf47759bc1",
+      "source_url": "https://github.com/edwardkim/rhwp/blob/d8ef16c0cb3c5939be891f994221cc67b56d7625/samples/inner-table-01.hwp",
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2010",
+        "version": "8.0.0.466"
+      },
+      "pdf_path": "pr-9854/original/hwp/inner-table-01-2020.pdf",
+      "pdf_sha256": "4eef775873ea9e62a5cc85be4dc083bb09422d44681220b6ef8951ef863071a1",
+      "pdf_size": 81183,
+      "pages": 2,
+      "rhwp_reported_input_pages": 2,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRDotum",
+        "MalgunGothic",
+        "MalgunGothicBold",
+        "Wingdings-Regular"
+      ],
+      "creator": "Hwp 2020 11.0.0.9172",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2020",
+        "job_id": "3c969e20-7d92-4bde-86fd-531c17301e24",
+        "mode": "hancom2020_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9854,
+      "case": "original",
+      "input_name": "inner-table-01.hwp",
+      "input_sha256": "15c24b0dabec0353da4e8445155f16a46eac6d370d5d65c81e8aa1cf47759bc1",
+      "source_url": "https://github.com/edwardkim/rhwp/blob/d8ef16c0cb3c5939be891f994221cc67b56d7625/samples/inner-table-01.hwp",
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2010",
+        "version": "8.0.0.466"
+      },
+      "pdf_path": "pr-9854/original/hwp/inner-table-01-2024.pdf",
+      "pdf_sha256": "b18dc49312548d085be481f10b1e34fd2ae9ae78ecccd454c621343cdb15b36f",
+      "pdf_size": 83135,
+      "pages": 2,
+      "rhwp_reported_input_pages": 2,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRDotum",
+        "MalgunGothic",
+        "MalgunGothicBold",
+        "Wingdings-Regular"
+      ],
+      "creator": "Hwp 2024 13.0.0.4225",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2024",
+        "job_id": "2d50308e-6ed1-4c94-b22e-82a7acbf4ffd",
+        "mode": "hancom2024_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9857,
+      "case": "original",
+      "input_name": "rank-upper-before.hwp",
+      "input_sha256": "6d822a4bc5f1d1d08b7e9d48f63c580bbfc49a5a3f0d4ad9ffb49febba9aabab",
+      "source_url": "https://github.com/turbobit/rhwp/blob/15c1c75de669c20b4eb13843cd6a41aa5b2a34aa/samples/issue9810/rank-upper-before.hwp",
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.2129"
+      },
+      "pdf_path": "pr-9857/original/hwp/rank-upper-before-2020.pdf",
+      "pdf_sha256": "d871d1e65bc24ea18b939d4b11b3da46e2d4f9d919b1053156af005e8b8938b7",
+      "pdf_size": 12043,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2020 11.0.0.9172",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2020",
+        "job_id": "292be3a9-d2b1-4cb3-accb-5adad6153221",
+        "mode": "hancom2020_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9857,
+      "case": "original",
+      "input_name": "rank-upper-before.hwp",
+      "input_sha256": "6d822a4bc5f1d1d08b7e9d48f63c580bbfc49a5a3f0d4ad9ffb49febba9aabab",
+      "source_url": "https://github.com/turbobit/rhwp/blob/15c1c75de669c20b4eb13843cd6a41aa5b2a34aa/samples/issue9810/rank-upper-before.hwp",
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.2129"
+      },
+      "pdf_path": "pr-9857/original/hwp/rank-upper-before-2024.pdf",
+      "pdf_sha256": "f8c767618abe62f1a9d4a6c98139099f19a619d5d58edb6b00c417809b299a48",
+      "pdf_size": 14080,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2024 13.0.0.4225",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2024",
+        "job_id": "9e120613-014f-4f2f-bca4-3f3a91ab8668",
+        "mode": "hancom2024_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9857,
+      "case": "original",
+      "input_name": "rank-upper-after.hwp",
+      "input_sha256": "451bef0af3a51c97733b797471f7915a1e7d61d1202748e5c798fcd4fb90128d",
+      "source_url": "https://github.com/turbobit/rhwp/blob/15c1c75de669c20b4eb13843cd6a41aa5b2a34aa/samples/issue9810/rank-upper-after.hwp",
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.2129"
+      },
+      "pdf_path": "pr-9857/original/hwp/rank-upper-after-2020.pdf",
+      "pdf_sha256": "14b842a86d6006899fa5aa8912d8cf66c416e9cf522333f14bc195bc7a149da8",
+      "pdf_size": 12061,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2020 11.0.0.9172",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2020",
+        "job_id": "ed406525-044e-44fe-90e2-23475c65718d",
+        "mode": "hancom2020_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9857,
+      "case": "original",
+      "input_name": "rank-upper-after.hwp",
+      "input_sha256": "451bef0af3a51c97733b797471f7915a1e7d61d1202748e5c798fcd4fb90128d",
+      "source_url": "https://github.com/turbobit/rhwp/blob/15c1c75de669c20b4eb13843cd6a41aa5b2a34aa/samples/issue9810/rank-upper-after.hwp",
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.2129"
+      },
+      "pdf_path": "pr-9857/original/hwp/rank-upper-after-2024.pdf",
+      "pdf_sha256": "6a14ce6f667e8cad14cc7372d06175d9e3ebe98894a508e180e598a1074661cc",
+      "pdf_size": 14088,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2024 13.0.0.4225",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2024",
+        "job_id": "176b8570-6f8c-4eb2-a100-655097aa7319",
+        "mode": "hancom2024_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9854,
+      "case": "same-spacing",
+      "input_name": "inner-table-01-same-spacing.hwp",
+      "input_sha256": "83aa5fa9d2f5a35c429d8dcd97d75819e794365bda81979922c9f9d9852af90d",
+      "published_input": "inputs/inner-table-01-same-spacing.hwp",
+      "parent_input": "samples/inner-table-01.hwp",
+      "parent_input_sha256": "15c24b0dabec0353da4e8445155f16a46eac6d370d5d65c81e8aa1cf47759bc1",
+      "editing_revision": "5dbfa39f44649a087ed21350f41b796f296da8eb",
+      "editing_result": {
+        "line_spacing": "직접 셀 180%, 중첩 셀 130%",
+        "byte_identical_to_unedited_resave": true,
+        "same_value_after_reopen": true
+      },
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2010",
+        "version": "8.0.0.466"
+      },
+      "pdf_path": "pr-9854/same-spacing/hwp/inner-table-01-same-spacing-2020.pdf",
+      "pdf_sha256": "44ff79ea5ff8e48bc73e06b2b4df04ca68f239cf450b1792554a47038bed6d17",
+      "pdf_size": 81183,
+      "pages": 2,
+      "rhwp_reported_input_pages": 2,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRDotum",
+        "MalgunGothic",
+        "MalgunGothicBold",
+        "Wingdings-Regular"
+      ],
+      "creator": "Hwp 2020 11.0.0.9172",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2020",
+        "job_id": "bb00c547-9bae-4645-88ab-4a816a1e7618",
+        "mode": "hancom2020_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9854,
+      "case": "same-spacing",
+      "input_name": "inner-table-01-same-spacing.hwp",
+      "input_sha256": "83aa5fa9d2f5a35c429d8dcd97d75819e794365bda81979922c9f9d9852af90d",
+      "published_input": "inputs/inner-table-01-same-spacing.hwp",
+      "parent_input": "samples/inner-table-01.hwp",
+      "parent_input_sha256": "15c24b0dabec0353da4e8445155f16a46eac6d370d5d65c81e8aa1cf47759bc1",
+      "editing_revision": "5dbfa39f44649a087ed21350f41b796f296da8eb",
+      "editing_result": {
+        "line_spacing": "직접 셀 180%, 중첩 셀 130%",
+        "byte_identical_to_unedited_resave": true,
+        "same_value_after_reopen": true
+      },
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2010",
+        "version": "8.0.0.466"
+      },
+      "pdf_path": "pr-9854/same-spacing/hwp/inner-table-01-same-spacing-2024.pdf",
+      "pdf_sha256": "81e09c42d614a4a168ce85c295de9d275402aa3dbeecb774b8b46ca4e5c9f0f3",
+      "pdf_size": 83135,
+      "pages": 2,
+      "rhwp_reported_input_pages": 2,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRDotum",
+        "MalgunGothic",
+        "MalgunGothicBold",
+        "Wingdings-Regular"
+      ],
+      "creator": "Hwp 2024 13.0.0.4225",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2024",
+        "job_id": "b11313e9-6ba9-46e8-8be0-1c646d60da8a",
+        "mode": "hancom2024_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9854,
+      "case": "same-spacing",
+      "input_name": "inner-table-01-same-spacing.hwpx",
+      "input_sha256": "b83f1e6499cea2c9b88925d23fefa070f39c67bb6597bcda6d346218d58d56e2",
+      "published_input": "inputs/inner-table-01-same-spacing.hwpx",
+      "parent_input": "samples/inner-table-01.hwp",
+      "parent_input_sha256": "15c24b0dabec0353da4e8445155f16a46eac6d370d5d65c81e8aa1cf47759bc1",
+      "editing_revision": "5dbfa39f44649a087ed21350f41b796f296da8eb",
+      "editing_result": {
+        "line_spacing": "직접 셀 180%, 중첩 셀 130%",
+        "byte_identical_to_unedited_resave": true,
+        "same_value_after_reopen": true
+      },
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.3524"
+      },
+      "pdf_path": "pr-9854/same-spacing/hwpx/inner-table-01-same-spacing-2020.pdf",
+      "pdf_sha256": "6f97fa972bb4befd6ce9fc0151f8ccb17c93b856abcb5b6450e7d25db5132ae6",
+      "pdf_size": 81183,
+      "pages": 2,
+      "rhwp_reported_input_pages": 2,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRDotum",
+        "MalgunGothic",
+        "MalgunGothicBold",
+        "Wingdings-Regular"
+      ],
+      "creator": "Hwp 2020 11.0.0.9172",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2020",
+        "job_id": "99013707-e665-4246-8059-40e346efebaa",
+        "mode": "hancom2020_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9854,
+      "case": "same-spacing",
+      "input_name": "inner-table-01-same-spacing.hwpx",
+      "input_sha256": "b83f1e6499cea2c9b88925d23fefa070f39c67bb6597bcda6d346218d58d56e2",
+      "published_input": "inputs/inner-table-01-same-spacing.hwpx",
+      "parent_input": "samples/inner-table-01.hwp",
+      "parent_input_sha256": "15c24b0dabec0353da4e8445155f16a46eac6d370d5d65c81e8aa1cf47759bc1",
+      "editing_revision": "5dbfa39f44649a087ed21350f41b796f296da8eb",
+      "editing_result": {
+        "line_spacing": "직접 셀 180%, 중첩 셀 130%",
+        "byte_identical_to_unedited_resave": true,
+        "same_value_after_reopen": true
+      },
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.3524"
+      },
+      "pdf_path": "pr-9854/same-spacing/hwpx/inner-table-01-same-spacing-2024.pdf",
+      "pdf_sha256": "5e4551df725f4684b188390a4fe9a5c0ac149454a097369c15a251156269327f",
+      "pdf_size": 83135,
+      "pages": 2,
+      "rhwp_reported_input_pages": 2,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRDotum",
+        "MalgunGothic",
+        "MalgunGothicBold",
+        "Wingdings-Regular"
+      ],
+      "creator": "Hwp 2024 13.0.0.4225",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2024",
+        "job_id": "0cdc9c3f-c8d5-4a44-881c-2ce85e8fbcca",
+        "mode": "hancom2024_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9854,
+      "case": "same-spacing",
+      "input_name": "re-03-latin-only-hancom-same-spacing.hwp",
+      "input_sha256": "dc432d5604fa29d9d25225627da4d76a3de51a567885c8515c6102e8e3fbd75e",
+      "published_input": "inputs/re-03-latin-only-hancom-same-spacing.hwp",
+      "parent_input": "samples/re-03-latin-only-hancom.hwp",
+      "parent_input_sha256": "52b8da3a7cd5625a5e9624aaa532be5faa29d9fc0fc96cc982109729d53cb09f",
+      "editing_revision": "5dbfa39f44649a087ed21350f41b796f296da8eb",
+      "editing_result": {
+        "line_spacing": "본문 첫 문단 160%",
+        "byte_identical_to_unedited_resave": true,
+        "same_value_after_reopen": true
+      },
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2010",
+        "version": "8.0.0.466"
+      },
+      "pdf_path": "pr-9854/same-spacing/hwp/re-03-latin-only-hancom-same-spacing-2020.pdf",
+      "pdf_sha256": "a314de50abfa23449058f97d3bd1a4d1ab2177760c3736d8f058026929f86209",
+      "pdf_size": 13028,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2020 11.0.0.9172",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2020",
+        "job_id": "cd9701e9-62c3-42bd-82ea-e0ba1743ac3d",
+        "mode": "hancom2020_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9854,
+      "case": "same-spacing",
+      "input_name": "re-03-latin-only-hancom-same-spacing.hwp",
+      "input_sha256": "dc432d5604fa29d9d25225627da4d76a3de51a567885c8515c6102e8e3fbd75e",
+      "published_input": "inputs/re-03-latin-only-hancom-same-spacing.hwp",
+      "parent_input": "samples/re-03-latin-only-hancom.hwp",
+      "parent_input_sha256": "52b8da3a7cd5625a5e9624aaa532be5faa29d9fc0fc96cc982109729d53cb09f",
+      "editing_revision": "5dbfa39f44649a087ed21350f41b796f296da8eb",
+      "editing_result": {
+        "line_spacing": "본문 첫 문단 160%",
+        "byte_identical_to_unedited_resave": true,
+        "same_value_after_reopen": true
+      },
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2010",
+        "version": "8.0.0.466"
+      },
+      "pdf_path": "pr-9854/same-spacing/hwp/re-03-latin-only-hancom-same-spacing-2024.pdf",
+      "pdf_sha256": "5b05b72ca7d840c96d7001a1a83a05f771dd156073fe60524cb881cc61cb8209",
+      "pdf_size": 14980,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2024 13.0.0.4225",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2024",
+        "job_id": "5da8392c-1532-4bb0-930a-4ba54e4c9145",
+        "mode": "hancom2024_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9854,
+      "case": "same-spacing",
+      "input_name": "re-03-latin-only-hancom-same-spacing.hwpx",
+      "input_sha256": "2a2bf45d2d182f7908724cc3c5e79ee4a83f9daffa1dbb07036c647bb64f0756",
+      "published_input": "inputs/re-03-latin-only-hancom-same-spacing.hwpx",
+      "parent_input": "samples/re-03-latin-only-hancom.hwp",
+      "parent_input_sha256": "52b8da3a7cd5625a5e9624aaa532be5faa29d9fc0fc96cc982109729d53cb09f",
+      "editing_revision": "5dbfa39f44649a087ed21350f41b796f296da8eb",
+      "editing_result": {
+        "line_spacing": "본문 첫 문단 160%",
+        "byte_identical_to_unedited_resave": true,
+        "same_value_after_reopen": true
+      },
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.3524"
+      },
+      "pdf_path": "pr-9854/same-spacing/hwpx/re-03-latin-only-hancom-same-spacing-2020.pdf",
+      "pdf_sha256": "4714a94353c3881f60427fdcbfca02dfe8f24117975d55d371ece9eaf9ed4d18",
+      "pdf_size": 13028,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2020 11.0.0.9172",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2020",
+        "job_id": "d229a9ae-fafb-4905-81c9-fbec8f042c98",
+        "mode": "hancom2020_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    },
+    {
+      "pr": 9854,
+      "case": "same-spacing",
+      "input_name": "re-03-latin-only-hancom-same-spacing.hwpx",
+      "input_sha256": "2a2bf45d2d182f7908724cc3c5e79ee4a83f9daffa1dbb07036c647bb64f0756",
+      "published_input": "inputs/re-03-latin-only-hancom-same-spacing.hwpx",
+      "parent_input": "samples/re-03-latin-only-hancom.hwp",
+      "parent_input_sha256": "52b8da3a7cd5625a5e9624aaa532be5faa29d9fc0fc96cc982109729d53cb09f",
+      "editing_revision": "5dbfa39f44649a087ed21350f41b796f296da8eb",
+      "editing_result": {
+        "line_spacing": "본문 첫 문단 160%",
+        "byte_identical_to_unedited_resave": true,
+        "same_value_after_reopen": true
+      },
+      "input_stored_product": {
+        "confidence": "metadata",
+        "product": "hancom-office-2020",
+        "version": "11.0.0.3524"
+      },
+      "pdf_path": "pr-9854/same-spacing/hwpx/re-03-latin-only-hancom-same-spacing-2024.pdf",
+      "pdf_sha256": "d492a7a6c03efa2f7bdd2272cde6864a2b7378775f638eb65461c977bb86378f",
+      "pdf_size": 14980,
+      "pages": 1,
+      "rhwp_reported_input_pages": 1,
+      "paper": "595 x 841 pts (A4)",
+      "pdf_fonts": [
+        "HCRBatang"
+      ],
+      "creator": "Hwp 2024 13.0.0.4225",
+      "producer": "Hancom PDF 1.3.0.550",
+      "mcp": {
+        "engine": "2024",
+        "job_id": "ba42a88e-1a0a-4389-82b3-9b0579c7a6f2",
+        "mode": "hancom2024_pdf_driver_one_up",
+        "method": 0,
+        "input_preprocess": "scripts_disabled"
+      }
+    }
+  ]
+}
